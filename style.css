@@ -714,3 +714,40 @@ body {
 .bottom-part .line-bottom {
     bottom: 10%;
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*       screen-container    */
+/*===========================*/
+
+.bottom-part .screen-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    position: relative;
+    width: var(--bottom-screen-container-width);
+    height: var(--lateral-height);
+    border-radius: var(--screen-border-radius);
+    box-shadow: var(--bottom-screen-container-3d-effect);
+
+}
+
+/*===========================*/
+/*         bottom-part       */
+/*       screen-container    */
+/*            screen         */
+/*===========================*/
+
+.bottom-part .screen {
+    width: var(--bottom-screen-width);
+    height: var(--bottom-screen-height);
+    border-radius: var(--screen-border-radius);
+    overflow: hidden;
+    user-select: none;
+    cursor: pointer;
+    background: var(--screen-bg-base-dark);
+}
+
+.screen.on {
+    background: var(--screen-bg-base-light);
+}
