@@ -198,3 +198,20 @@ arrowsContainer.addEventListener("mouseup", () => {
 });
 
 arrowsContainer.addEventListener("mouseleave", resetTransformArrow);
+
+/*===========================*/
+/*        Power Button       */
+/*===========================*/
+
+const powerButton = document.querySelector(".bottom-part .power-button");
+const notificationLeds = document.querySelectorAll(".bottom-part .led");
+const wirelessLed = document.querySelector(".hinge-cylinder .wireless-led");
+
+let toggleClass = true;
+
+powerButton.addEventListener("click", () => {
+  wirelessLed.classList.toggle("spotpass");
+
+  notificationLeds[0].classList.toggle("notification");
+  notificationLeds[2].classList.toggle("street-pass");
+});
