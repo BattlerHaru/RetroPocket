@@ -818,3 +818,70 @@ body {
         -2px -2px 3px rgba(0, 0, 0, 0.4);
     cursor: pointer;
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*       panel-container     */
+/*        lateral-panel      */
+/*        lateral right      */
+/*         abxy-buttons      */
+/*===========================*/
+
+.bottom-part .lateral-panel .abxy-buttons-container {
+    width: 150px;
+    height: 250px;
+    margin-top: -30px;
+    display: grid;
+    place-items: center;
+    place-content: center;
+    grid-template-columns: repeat(3, 30px);
+    grid-template-rows: repeat(3, 30px);
+    gap: 16px;
+}
+
+.bottom-part .abxy-buttons-container>.btn {
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+    border: 2.5px solid #FFFFFF20;
+    background-color: var(--bg-base-color);
+    background: none;
+    box-shadow: inset 3px 0 5px rgba(130, 160, 255, 0.4),
+        inset -3px 0 5px rgba(0, 0, 0, 0.6),
+        inset 0 3px 5px rgba(130, 160, 255, 0.4),
+        inset 0 -3px 5px rgba(0, 0, 0, 0.6),
+        0 2px 4px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    text-transform: uppercase;
+    user-select: none;
+    transition:
+        transform 0.12s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.x {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.y {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.a {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.b {
+    grid-column: 2;
+    grid-row: 3;
+}
