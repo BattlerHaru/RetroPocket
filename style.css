@@ -985,3 +985,60 @@ body {
     background: linear-gradient(to bottom, #181818 0%, #0e0e0e 100%);
     transform: translateY(0.5px) scale(0.97);
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*      notification-leds    */
+/*===========================*/
+
+.bottom-part .notification-leds {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    width: 125px;
+    height: 20px;
+    position: absolute;
+    bottom: 6px;
+    right: 35px;
+}
+
+.bottom-part .notification-leds>.led {
+    width: 8px;
+    height: 16px;
+    background: linear-gradient(to bottom, #444, #222);
+    box-shadow: none;
+    transition:
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/*===========================*/
+/*         bottom-part       */
+/*      notification-leds    */
+/*         code color        */
+/*===========================*/
+
+/* First led */
+.bottom-part .notification-leds .notification {
+    background: linear-gradient(to bottom, #66ccff, #0099ff);
+    box-shadow: 0 0 10px #0099ff, 0 0 20px #0099ff;
+}
+
+/* First led */
+.bottom-part .notification-leds .low-battery {
+    background: linear-gradient(to bottom, #ff6666, #cc0000);
+    box-shadow: 0 0 10px #cc0000, 0 0 20px #cc0000;
+}
+
+/* Second led */
+.bottom-part .notification-leds .charging {
+    background: linear-gradient(to bottom, #ffcc66, #ff9900);
+    box-shadow: 0 0 10px #ff9900, 0 0 20px #ff9900;
+}
+
+/* Third led */
+.bottom-part .notification-leds .street-pass {
+    background: linear-gradient(to bottom, #ffff66, #ffcc00);
+    box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;
+}
