@@ -630,3 +630,87 @@ body {
     pointer-events: none;
     transition: transform 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*       panel-container     */
+/*        lateral-panel      */
+/*       arrows-container    */
+/*===========================*/
+
+.bottom-part .lateral-panel .arrows-container {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    user-select: none;
+}
+
+.bottom-part .arrow-stick {
+    width: 120px;
+    height: 120px;
+    background-color: var(--bg-base-color);
+    border-radius: 100%;
+    clip-path: polygon(0 35%, 35% 35%, 35% 0, 65% 0, 65% 35%, 100% 35%, 100% 65%, 65% 65%, 65% 100%, 35% 100%, 35% 65%, 0 65%);
+    box-shadow:
+        /* left */
+        inset 2px 0 3px rgba(255, 255, 255, 0.4),
+        /* right */
+        inset -2px 0 3px rgba(0, 0, 0, 0.6),
+        /* top */
+        inset 0 2px 3px rgba(255, 255, 255, 0.4),
+        /* bottom */
+        inset 0 -2px 3px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+    transform-style: preserve-3d;
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+
+.bottom-part .arrow-line {
+    position: absolute;
+    background-color: #c1c1c1;
+    border-radius: 6px;
+    z-index: 3;
+    transition: transform 0.1s ease;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+    transform-style: preserve-3d;
+}
+
+.arrow-stick,
+.arrow-line {
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+}
+
+.bottom-part .line-left,
+.bottom-part .line-right {
+    width: 20px;
+    height: 4px;
+    top: 48%;
+}
+
+.bottom-part .line-left {
+    left: 10%;
+}
+
+.bottom-part .line-right {
+    right: 10%;
+}
+
+.bottom-part .line-top,
+.bottom-part .line-bottom {
+    width: 4px;
+    height: 20px;
+    left: 48%;
+}
+
+.bottom-part .line-top {
+    top: 10%;
+}
+
+.bottom-part .line-bottom {
+    bottom: 10%;
+}
