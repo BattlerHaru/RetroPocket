@@ -885,3 +885,103 @@ body {
     grid-column: 2;
     grid-row: 3;
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*       panel-container     */
+/*        lateral-panel      */
+/*        lateral right      */
+/*         abxy-buttons      */
+/*    pulse button effect    */
+/*===========================*/
+
+.bottom-part .abxy-buttons-container>.btn:hover {
+    box-shadow:
+        inset 2px 0 4px rgba(130, 160, 255, 0.5),
+        inset -2px 0 4px rgba(0, 0, 0, 0.6),
+        inset 0 2px 4px rgba(130, 160, 255, 0.5),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.6),
+        0 1px 2px rgba(0, 0, 0, 0.3);
+    transform: translateY(1px);
+}
+
+.bottom-part .abxy-buttons-container>.btn:active {
+    box-shadow: inset 4px 2px 6px rgba(0, 0, 0, 0.6),
+        inset -4px -2px 6px rgba(130, 160, 255, 0.2),
+        0 0 0 transparent;
+    transform: translateY(1px);
+}
+
+/*===========================*/
+/*         bottom-part       */
+/*       panel-container     */
+/*        lateral-panel      */
+/*        lateral right      */
+/* control-buttons-container */
+/*===========================*/
+
+.bottom-part .control-buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+
+.bottom-part .control-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    user-select: none;
+}
+
+.bottom-part .control-button .btn {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, #2a2a2a 0%, #1a1a1a 50%, #111 100%);
+    border: 1px solid #00000070;
+    box-shadow: inset 1px 1px 2px rgba(255, 255, 255, 0.1), inset -1px -1px 2px rgba(0, 0, 0, 0.6), 0 1px 1px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    transition:
+        background 0.12s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.12s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bottom-part .control-button .text {
+    width: 100px;
+    height: 100%;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    color: #ffffff;
+    opacity: 0.1;
+}
+
+/*===========================*/
+/*         bottom-part       */
+/*       panel-container     */
+/*        lateral-panel      */
+/*        lateral right      */
+/* control-buttons-container */
+/*    pulse button effect    */
+/*===========================*/
+
+.bottom-part .control-button .btn:hover {
+    box-shadow: inset 1px 1px 2px rgba(255, 255, 255, 0.15),
+        inset -1px -1px 2px rgba(0, 0, 0, 0.6),
+        0 0.5px 1px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(to bottom, #222 0%, #111 100%);
+    transform: translateY(0.5px);
+}
+
+.bottom-part .control-button .btn:active {
+    box-shadow: inset 1.5px 1.5px 2px rgba(0, 0, 0, 0.5),
+        inset -1px -1px 1.5px rgba(255, 255, 255, 0.05);
+    background: linear-gradient(to bottom, #181818 0%, #0e0e0e 100%);
+    transform: translateY(0.5px) scale(0.97);
+}
