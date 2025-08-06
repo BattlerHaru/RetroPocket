@@ -215,3 +215,15 @@ powerButton.addEventListener("click", () => {
   notificationLeds[0].classList.toggle("notification");
   notificationLeds[2].classList.toggle("street-pass");
 });
+
+/*===========================*/
+/*        Power Screen       */
+/*===========================*/
+
+const screens = document.querySelectorAll(".screen");
+
+screens[1].addEventListener("click", () => {
+  screens.forEach((screen) => {
+    screen.classList.toggle("on");
+  });
+});
