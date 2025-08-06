@@ -751,3 +751,45 @@ body {
 .screen.on {
     background: var(--screen-bg-base-light);
 }
+
+/*===========================*/
+/*         bottom-part       */
+/*       screen-container    */
+/*         home-button       */
+/*===========================*/
+
+.bottom-part .home-button {
+    background: #1a3e86;
+    width: 65px;
+    height: 35px;
+    position: absolute;
+    border-radius: 20px;
+    bottom: 15px;
+    cursor: pointer;
+    box-shadow: 0 3px var(--bg-base-color);
+    transition: background 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+        transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.2s ease;
+    transform-origin: center bottom;
+    transform: translateY(0) scale(1);
+}
+
+.bottom-part .home-button:hover {
+    background: #193c82;
+    transform: translateY(.5px);
+    box-shadow: 0 2px #0f265c;
+}
+
+.bottom-part .home-button:active {
+    background: #193d84;
+    transform: translateY(4px) scale(0.98);
+    box-shadow: 0 2px #0f265c;
+}
+
+.bottom-part .screen-container svg {
+    width: 100%;
+    height: 100%;
+    fill: #1d488e;
+    border-radius: 8px;
+    opacity: 0.9;
+}
